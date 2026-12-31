@@ -1,10 +1,10 @@
 # BLACKEX — plano de completude vs ARTEX/Decepticon
 
-Estado 24/12/2026. Fork do Hermes com a arquitetura dos dois enxertada.
+Estado 24/12/2026. Fork do Blacktex com a arquitetura dos dois enxertada.
 Repo: https://github.com/ohackercego/blacktex (branch main).
 
 ## Feito (commits 1..13)
-- Renome completo hermes->blackex (codigo, modulos, docs, fixtures, snapshot).
+- Renome completo blacktex->blackex (codigo, modulos, docs, fixtures, snapshot).
 - blackex_artex: dois grafos (assets+exploracao), planner/worker, escopo
   fail-closed, escudo code-owned, gate RoE no pre-dispatch de toda ferramenta,
   especialistas via subagentes reais (delegate_task).
@@ -13,7 +13,7 @@ Repo: https://github.com/ohackercego/blacktex (branch main).
   llm-redteam (AATMF v3) do Decepticon.
 - Toolset blackex no core de todas as plataformas (cli/telegram/discord/cron).
 - SOUL.md com identidade e modelo operacional (aprovado pelo operador).
-- 20 testes dos enxertos + CI do Hermes: 3.189 passando (2 falhas de ambiente).
+- 20 testes dos enxertos + CI do Blacktex: 3.189 passando (2 falhas de ambiente).
 
 ## Falta (prioridade de valor)
 ### Do ARTEX (Go)
@@ -25,7 +25,7 @@ Repo: https://github.com/ohackercego/blacktex (branch main).
 4. egress/: governador de ruido (token bucket por host, backoff 429/503).
 5. sidequestion/: pergunta ao operador no meio do run (suspensao de intent).
 6. report/: entregaveis markdown/csv/json de achados.
-7. llmpool/: rotacao e saude de provedores (o Hermes ja tem; falta o padrao
+7. llmpool/: rotacao e saude de provedores (o Blacktex ja tem; falta o padrao
    de circuito do ARTEX: failover com usage recording).
 8. unlocked_chains: cadeias de exploit computadas em codigo a partir do grafo.
 ### Do Decepticon (Python)

@@ -1295,7 +1295,7 @@ MIGRATIONS: tuple[tuple[int, Callable[[dict[str, Any], dict[str, Any], bool], No
     (60, functools.partial(_rewrite_stale_defaults, section="lsp", rows=_LSP_DEFAULTS)),
     # 60 → 61: a saved GPT-Live default model follows the credential's default (see _migrate_to_61).
     (61, _migrate_to_61),
-    # 61 → 62: renamed legacy storage value remains portable across the Hermes → Blacktex rename.
+    # 61 → 62: renamed legacy storage value remains portable across the Blacktex → Blacktex rename.
     (62, _migrate_to_62),
 )
 

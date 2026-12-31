@@ -4,7 +4,7 @@ Cada especialista e um delegate_task com prompt/objetivo proprio, no
 mesmo modelo do Decepticon: o especialista devolve OBSERVATIONS,
 BLOCKED ou BUDGET_EXHAUSTED; observacao separada de hipotese.
 
-O delegador usa o spawn real do Hermes (agent.subagents.spawn.delegate_task)
+O delegador usa o spawn real do Blacktex (agent.subagents.spawn.delegate_task)
 quando ha parent_agent; em teste/sem agente, cai no executor injetado.
 """
 from __future__ import annotations

@@ -1,4 +1,4 @@
-"""Blackex — Hermes Agent fork com a arquitetura ARTEX + Decepticon.
+"""Blackex — Blacktex Agent fork com a arquitetura ARTEX + Decepticon.
 
 Modulos:
 - blackex_artex: dois grafos (assets + exploracao), planner/worker,

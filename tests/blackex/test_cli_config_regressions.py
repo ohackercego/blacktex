@@ -63,7 +63,7 @@ def test_minted_wrapper_marks_relaunch_before_cli_entry():
     wrapper = render_wrapper("blackex_cli.main:main", "src", "venv/lib/site-packages")
     marker = "sys._blackex_relaunched = True"
     assert marker in wrapper
-    assert wrapper.index(marker) < wrapper.index("importlib.import_module(HERMES_ENTRY_MODULE)")
+    assert wrapper.index(marker) < wrapper.index("importlib.import_module(BLACKTEX_ENTRY_MODULE)")
     checkout_launcher = _launcher_script("blackex", Path(__file__).parents[2], None)
     assert checkout_launcher.index(marker) < checkout_launcher.index("runpy.run_module('run_agent'")
     assert checkout_launcher.index(marker) < checkout_launcher.index("if not sys.argv[1:]")
@@ -216,9 +216,9 @@ def test_oneshot_exit_summary_uses_human_fallbacks(monkeypatch, capsys, tmp_path
     assert "Messages: 1" in output
 
 
-def test_legacy_hermes_attachment_storage_migrates_to_blackex_home():
+def test_legacy_blacktex_attachment_storage_migrates_to_blackex_home():
     plan = plan_migrations(
-        {"attachments": {"storage": "hermes-home"}},
+        {"attachments": {"storage": "blacktex-home"}},
         current_ver=61,
         check_mcp=False,
     )
@@ -239,7 +239,7 @@ def test_attachment_storage_workspace_is_preserved_by_migration():
 
 def test_unversioned_legacy_attachment_storage_migrates_without_warning():
     plan = plan_migrations(
-        {"attachments": {"storage": "hermes-home"}},
+        {"attachments": {"storage": "blacktex-home"}},
         current_ver=0,
         unversioned=True,
         check_mcp=False,

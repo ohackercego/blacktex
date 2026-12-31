@@ -100,7 +100,7 @@ class Orquestrador:
              executar) -> dict:
         """Despacha UM especialista. Fail-closed no escopo; o especialista
         e uma funcao `executar(alvo, objetivo)` injetada pelo chamador
-        (no fork real, o subagente do Hermes)."""
+        (no fork real, o subagente do Blacktex)."""
         if especialista not in ESPECIALISTAS:
             return {"estado": "BLOCKED", "motivo": f"especialista desconhecido: {especialista}"}
         if not self._no_escopo(alvo):

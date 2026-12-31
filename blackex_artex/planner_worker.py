@@ -113,7 +113,7 @@ class Planner:
 
 
 class Worker:
-    """Executa um intent. O executor real (bash/ferramentas do Hermes) fica
+    """Executa um intent. O executor real (bash/ferramentas do Blacktex) fica
     fora: `executar` recebe uma funcao e grava o que ela devolve."""
 
     def __init__(self, grafo: GrafoBlackex, alvo: str = "", tecnica: str = "") -> None:

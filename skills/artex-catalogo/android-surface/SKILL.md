@@ -61,7 +61,7 @@ The JSON contains:
   limit left a certificate out of the list.
 - `frameworks`: application frameworks recognized from bundled files
   (`flutter`, `react_native`, `cordova`, `capacitor`, `xamarin`, `unity`) with
-  the files that prove them, and `hermes_bytecode` for a React Native bundle.
+  the files that prove them, and `blacktex_bytecode` for a React Native bundle.
   Use it to choose the artifact to review: the JavaScript bundle or
   `assets/www` rather than the DEX files, or `libapp.so` for Flutter.
 - `splits`: the split attributes of a split APK. The tool also accepts an

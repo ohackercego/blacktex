@@ -1,8 +1,8 @@
-"""Integra o enxerto ao agente Blackex (Hermes).
+"""Integra o enxerto ao agente Blackex (Blacktex).
 
 Exposto como toolset: o agente ganha ferramentas grafo_* e task_* que
 escrevem nos dois grafos e despacham especialistas. O agente continua
-sendo o Hermes (loop, skills, memoria); o que muda e o modelo de
+sendo o Blacktex (loop, skills, memoria); o que muda e o modelo de
 operacao: intents + provas + escopo fail-closed.
 """
 from __future__ import annotations

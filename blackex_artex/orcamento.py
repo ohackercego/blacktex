@@ -4,7 +4,7 @@
 - Rodada do planner tem medidor proprio (wrapup inclusive).
 - Worker herda o orcamento da tarefa: o limite e da TAREFA, nao do
   processo (o max_iterations e compartilhado com subagentes, padrao do
-  Hermes — aqui espelhamos com o ledger).
+  Blacktex — aqui espelhamos com o ledger).
 """
 from __future__ import annotations
 

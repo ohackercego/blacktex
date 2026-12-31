@@ -38,7 +38,7 @@ class Pool:
     def do_env(cls) -> Pool:
         """Perfis do BLACKEX_LLM_POOL: 'nome|modelo|prioridade;...' com a
         chave de cada um no env (BLACKEX_LLM_KEY_<NOME>) — o padrao dos
-        providers custom do Hermes."""
+        providers custom do Blacktex."""
         import os
         bruto = os.getenv("BLACKEX_LLM_POOL", "")
         membros: list[Member] = []

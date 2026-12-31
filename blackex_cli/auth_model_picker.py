@@ -299,7 +299,7 @@ def _prompt_model_selection(
     _upgrade_url = (portal_url or DEFAULT_NOUS_PORTAL_URL).rstrip("/")
     n = len(ordered)
 
-    # SELECAO POR NUMEROS (o padrao do Hermes no Windows): sem curses —
+    # SELECAO POR NUMEROS (o padrao do Blacktex no Windows): sem curses —
     # cada opcao como '1) modelo', o operador digita o numero.
     if True:
         choices = [rows.segments(mid) for mid in ordered] + [_CUSTOM_LABEL, _SKIP_LABEL]

@@ -1,4 +1,4 @@
-"""Blackex Artex — os dois grafos do ARTEX no Hermes.
+"""Blackex Artex — os dois grafos do ARTEX no Blacktex.
 
 Asset graph: o que existe no alvo (assets, escopo, fingerprints).
 Exploration graph: o que foi tentado, com que resultado e por que

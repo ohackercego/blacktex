@@ -4,7 +4,7 @@ Blackex: a memória que se auto-melhora com o uso e NUNCA piora.
 O mecanismo (cada regra com a sua guarda):
 - Cada técnica acumula eficácia com o uso: tentativas, confirmações,
   negativos — a taxa atualiza a cada intent processado (sem token).
-- O RELATÓRIO DE LIÇÕES (o estilo Hermes ao melhorar uma skill): após cada
+- O RELATÓRIO DE LIÇÕES (o estilo Blacktex ao melhorar uma skill): após cada
   engajamento, o daemon escreve o relatório detalhado — o que funcionou, o
   que falhou, por quê, com números — no pack da memória.
 - A guarda anti-degradação: uma técnica nunca é removida — no máximo é
@@ -75,7 +75,7 @@ FROM bx_memoria WHERE tecnica=? AND contexto=?""", (tecnica, contexto)).fetchone
 
     # --------------------------------------------------- o relatório de lições
     def relatorio_licoes(self, contexto: str) -> dict:
-        """O relatório detalhado do engajamento (o estilo Hermes ao melhorar
+        """O relatório detalhado do engajamento (o estilo Blacktex ao melhorar
         uma skill): o que funcionou, o que falhou, por quê, com números."""
         rows = self.con.execute("""
 SELECT tecnica, resultado, vezes, detalhe FROM bx_memoria WHERE contexto=?

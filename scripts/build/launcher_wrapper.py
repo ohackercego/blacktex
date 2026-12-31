@@ -1,7 +1,7 @@
 """Bundled-payload CLI entry wrapper — the distlib launcher's zip overlay.
 
 scripts/build/launchers.py reads this file, substitutes the four
-HERMES_* placeholders (see the constants below), and hands the result to
+BLACKTEX_* placeholders (see the constants below), and hands the result to
 a distlib ScriptMaker as
 the script text. On win32 the minted artifact is a real PE: the distlib
 launcher stub + a shebang whose interpreter is the ``<launcher_dir>``
@@ -38,10 +38,10 @@ import os
 import site
 import sys
 
-HERMES_ENTRY_MODULE = "__HERMES_ENTRY_MODULE__"
-HERMES_ENTRY_FUNC = "__HERMES_ENTRY_FUNC__"
-HERMES_REPO_REL = "__HERMES_REPO_REL__"
-HERMES_SITE_REL = "__HERMES_SITE_REL__"
+BLACKTEX_ENTRY_MODULE = "__BLACKTEX_ENTRY_MODULE__"
+BLACKTEX_ENTRY_FUNC = "__BLACKTEX_ENTRY_FUNC__"
+BLACKTEX_REPO_REL = "__BLACKTEX_REPO_REL__"
+BLACKTEX_SITE_REL = "__BLACKTEX_SITE_REL__"
 
 
 def _join_rel(here, rel):
@@ -59,7 +59,7 @@ def launcher_dir(argv0):
 def payload_sys_paths(here):
     """Import roots for the sealed payload: repo first (wins), then the
     venv's dependency tree — mirroring the old shim's PYTHONPATH order."""
-    return [_join_rel(here, HERMES_REPO_REL), _join_rel(here, HERMES_SITE_REL)]
+    return [_join_rel(here, BLACKTEX_REPO_REL), _join_rel(here, BLACKTEX_SITE_REL)]
 
 
 def default_pycache_dir(environ):
@@ -124,8 +124,8 @@ def main(argv=None):
     # PM's currency guard must recognize this as the launcher's child process
     # before importing the CLI package, whose startup may consult that guard.
     sys._blackex_relaunched = True
-    module = importlib.import_module(HERMES_ENTRY_MODULE)
-    target = getattr(module, HERMES_ENTRY_FUNC)
+    module = importlib.import_module(BLACKTEX_ENTRY_MODULE)
+    target = getattr(module, BLACKTEX_ENTRY_FUNC)
     # main() reads sys.argv; hand it the real argv (argv[0] stays the
     # launcher path, exactly like a console-script entry point).
     return target()

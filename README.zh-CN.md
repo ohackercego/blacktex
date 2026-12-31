@@ -10,7 +10,7 @@
 
 给它一个目标和任务。它会规划工作、通过专家智能体执行、把与目标的每次交互记录为证据，并且只声称能用复现的 PoC 证明的内容。
 
-它构建于三个项目之上。[Hermes Agent](https://github.com/NousResearch/hermes-agent) 提供运行时：智能体循环、记忆、技能、Web 界面，以及 Telegram、Discord、WhatsApp 等消息网关。[ARTEX](https://github.com/BaaRai/ARTEX) 贡献方法论：两个图（资产图和探索图）、发出 intent 的规划器、各执行一条 intent 的工作者，以及附在每个发现上的证据。[Decepticon](https://github.com/BitterSecurity/Decepticon) 贡献编排：各守其位的专家智能体、隔离沙箱，以及作为文档的交战规则（RoE）。
+它构建于三个项目之上。[Blacktex Agent](https://github.com/NousResearch/blacktex-agent) 提供运行时：智能体循环、记忆、技能、Web 界面，以及 Telegram、Discord、WhatsApp 等消息网关。[ARTEX](https://github.com/BaaRai/ARTEX) 贡献方法论：两个图（资产图和探索图）、发出 intent 的规划器、各执行一条 intent 的工作者，以及附在每个发现上的证据。[Decepticon](https://github.com/BitterSecurity/Decepticon) 贡献编排：各守其位的专家智能体、隔离沙箱，以及作为文档的交战规则（RoE）。
 
 进攻性学说内置于智能体的灵魂（SOUL.md、角色提示词、来自两个目录的 347 项技能）。授权层存在于代码中——作为**你的**规则，而非内置的拒绝。当平台拦截某项操作时，拦截带有 `Blocked by hook:` 签名，目标内容无法伪造该签名。
 
@@ -151,7 +151,7 @@ python testes_antirecusa.py  # 零拒绝强制 (6)
 
 ## 来源
 
-- [Hermes Agent](https://github.com/NousResearch/hermes-agent) (MIT) — 运行时、网关、技能、记忆、cron、子智能体、Web 界面。
+- [Blacktex Agent](https://github.com/NousResearch/blacktex-agent) (MIT) — 运行时、网关、技能、记忆、cron、子智能体、Web 界面。
 - [ARTEX](https://github.com/BaaRai/ARTEX) (AGPL-3.0) — 图、intent、流量证据、拦截、出口、探测、knowledge、jepa。
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) (Apache 2.0) — 红队编排器、专家、沙箱、RoE、技能目录。
 

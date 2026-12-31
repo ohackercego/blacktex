@@ -23,8 +23,8 @@ Deploy via image — no source checkout or extra sandbox images needed.
   IMAGE=ghcr.io/poliakarmai/gsc-scanner@sha256:d56381e83e300dcbca06ad17475d877a648a0f59263f45330da9d7d4c4c3bf05
   docker pull "$IMAGE"
   ```
-- **State volume**: `scan_repo` persists findings to SQLite (`/app/.hermes/state`).
-  Mount a writable volume: `-v gsc-state:/app/.hermes/state`.
+- **State volume**: `scan_repo` persists findings to SQLite (`/app/.blacktex/state`).
+  Mount a writable volume: `-v gsc-state:/app/.blacktex/state`.
 - **Sandbox (bwrap)**: `verify_finding` executes PoCs inside a bubblewrap sandbox
   (mount/pid/net/user namespaces, empty env, read-only system tree). Requires two
   container flags:
@@ -53,7 +53,7 @@ docker run --rm \
   --security-opt seccomp=unconfined --security-opt apparmor=unconfined \
   -p 127.0.0.1:8001:8001 \
   -v /data/targets:/data:ro \
-  -v gsc-state:/app/.hermes/state \
+  -v gsc-state:/app/.blacktex/state \
   -e GSC_MCP_TOKEN=<random-token> \
   -e GSC_ALLOWED_ROOTS=/data \
   "$IMAGE" mcp --transport http --host 0.0.0.0 --port 8001
