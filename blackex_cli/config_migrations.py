@@ -1106,12 +1106,12 @@ def _migrate_to_61(config: dict[str, Any], results: dict[str, Any], quiet: bool)
 
 def _migrate_to_62(config: dict[str, Any], results: dict[str, Any], quiet: bool) -> None:
     attachments = _dict_at(config, "attachments")
-    if attachments.get("storage") != "hermes-home":
+    if attachments.get("storage") != "blackex-home":
         return
     attachments["storage"] = "blackex-home"
     config["attachments"] = attachments
-    _record(results, quiet, "attachments.storage hermes-home→blackex-home",
-            "  ✓ Migrated attachments.storage from hermes-home to blackex-home.")
+    _record(results, quiet, "attachments.storage blackex-home→blackex-home",
+            "  ✓ Migrated attachments.storage from blackex-home to blackex-home.")
 
 
 _LSP_DEFAULTS = (

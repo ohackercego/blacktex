@@ -1071,12 +1071,12 @@ def _get_platform_tools(config: dict, platform: str, *, include_default_mcp_serv
     # disappear.
     _LEGACY_TOOLSET_ALIASES: dict = {
         "blackex": ("blackex-cli", "blackex-api-server"),
-        "hermes-cli": ("blackex-cli",),
-        "hermes-telegram": ("blackex-telegram",),
-        "hermes-discord": ("blackex-discord",),
-        "hermes-whatsapp": ("blackex-whatsapp",),
-        "hermes-slack": ("blackex-slack",),
-        "hermes-signal": ("blackex-signal",),
+        "blackex-cli": ("blackex-cli",),
+        "blackex-telegram": ("blackex-telegram",),
+        "blackex-discord": ("blackex-discord",),
+        "blackex-whatsapp": ("blackex-whatsapp",),
+        "blackex-slack": ("blackex-slack",),
+        "blackex-signal": ("blackex-signal",),
     }
     expanded: list = []
     for name in toolset_names:
